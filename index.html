@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الجفال للأسبيرات الكورية سكند هاند</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* خلفية متحركة */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,215,0,0.05) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 25px;
+            padding: 50px 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .logo-icon {
+            font-size: 70px;
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: #ffd700;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            line-height: 1.4;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #aaa;
+            margin-bottom: 40px;
+        }
+
+        .dev-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: #1a1a2e;
+            font-size: 1.8rem;
+            font-weight: bold;
+            padding: 20px 50px;
+            border-radius: 50px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+            animation: pulse 2s infinite;
+            letter-spacing: 2px;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 15px 40px rgba(255, 107, 107, 0.7); }
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 30px 0 50px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 65%;
+            background: linear-gradient(90deg, #ffd700, #ff6b6b);
+            border-radius: 10px;
+            animation: progress 3s ease-in-out infinite;
+            position: relative;
+        }
+
+        @keyframes progress {
+            0% { width: 30%; }
+            50% { width: 75%; }
+            100% { width: 30%; }
+        }
+
+        .branches-title {
+            font-size: 1.5rem;
+            color: #ffd700;
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .branches-title::before,
+        .branches-title::after {
+            content: '★';
+            margin: 0 15px;
+            color: #ff6b6b;
+        }
+
+        .branches {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .branch {
+            flex: 1;
+            min-width: 150px;
+            background: rgba(255, 215, 0, 0.1);
+            border: 2px solid rgba(255, 215, 0, 0.4);
+            border-radius: 15px;
+            padding: 25px 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .branch:hover {
+            background: rgba(255, 215, 0, 0.2);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(255, 215, 0, 0.3);
+            border-color: #ffd700;
+        }
+
+        .branch .icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .branch .name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.5rem; }
+            .dev-badge { font-size: 1.3rem; padding: 15px 30px; }
+            .branch { min-width: 120px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-icon">⚙️</div>
+        
+        <h1>الجفال للأسبيرات الكورية</h1>
+        <p class="subtitle">سكند هاند - قطع غيار أصلية بأسعار مناسبة</p>
+
+        <div class="dev-badge">🚧 قيد التطوير 🚧</div>
+
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+
+        <h2 class="branches-title">فروعنا</h2>
+        <div class="branches">
+            <div class="branch">
+                <div class="icon">📍</div>
+                <div class="name">عطبرة</div>
+            </div>
+            <div class="branch">
+                <div class="icon">📍</div>
+                <div class="name">أم درمان</div>
+            </div>
+            <div class="branch">
+                <div class="icon">📍</div>
+                <div class="name">الخرطوم</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2025 الجفال للأسبيرات الكورية - جميع الحقوق محفوظة
+        </div>
+    </div>
+</body>
+</html>
